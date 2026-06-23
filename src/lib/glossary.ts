@@ -1,0 +1,30 @@
+// In-product glossary (PRODUCT-REVIEW P1) - so the acronym wall is decodable without a manual.
+export const GLOSSARY: Record<string, string> = {
+  IPOR: 'Inventory Perfect-Order Rate - orders fulfilled exactly as promised / orders accepted. Helm’s single North-Star.',
+  ATP: 'Available-to-Promise - stock you can actually sell. Reliable ATP strips out phantom before anything is promised.',
+  phantom: 'Phantom stock = raw stock - Reliable ATP. Units the system counts but cannot actually ship (returns pre-QC, damaged, stale feeds).',
+  'Reliable ATP': 'The truthful sellable stock after removing QC-hold, damaged, reserved, stale-feed and scarcity-reserve units.',
+  ROBD: 'Return Open-Box Delivery - an open-box inspection at return pickup that records contents and condition.',
+  SPF: 'Seller Protection Fund - a claim for a damaged / lost / short shipment, filed with evidence inside a window.',
+  SOV: 'Share of Voice - your share of category views (Awareness) or product-page views (Consideration) vs competitors.',
+  CHI: 'Courier Health Index - SCALE’s composite of courier reliability (SLA-breach, COD-RTO, damage). A sub-system primary, not the North-Star.',
+  NDR: 'Non-Delivery Report - a failed delivery attempt (address not found, customer unavailable).',
+  RTO: 'Return to Origin - an undelivered shipment sent back to you. The costliest fulfilment outcome, especially for COD.',
+  FBF: 'Fulfilment by Marketplace - the marketplace stores and ships your stock from its fulfilment centres.',
+  MHI: 'Merchant Happiness Index - the D2C-merchant label for SHI (identical construction).',
+  SHI: 'Seller Happiness Index - a 0-100 composite of cost / experience / growth health. A primary metric, not the North-Star.',
+  TAR: 'Trusted Automation Rate - the share of decisions the engine resolves without unplanned human escalation (auto + 1-tap).',
+  GMV: 'Gross Merchandise Value - the total Rs value of goods sold.',
+  ACoS: 'Advertising Cost of Sale - ad spend / attributed sales (lower is better).',
+  ROAS: 'Return on Ad Spend - attributed sales / ad spend (higher is better).',
+  SLA: 'Service-Level Agreement - the dispatch / delivery time commitment a courier or seller makes.',
+  PPV: 'Product-Page Views - unique users who viewed the brand’s product page (the Consideration stage).',
+  'Buy-Box': 'The default “Add to cart” offer on a shared listing - winning it captures most of the sales.',
+  COD: 'Cash on Delivery - paid in cash at the door. Higher RTO risk and a working-capital lag until remittance.',
+  'Landed margin': 'Net Rs after every cost (commission, shipping, GST, TCS/TDS, returns-risk, ads, working-capital), from one engine.',
+  'Promise-Fallout': 'Each cancellation / return / RTO attributed to its root mechanism, ranked by financial and trust impact.',
+  AWB: 'Air Waybill - the courier tracking number for a shipment.',
+  'Phantom drift': 'How fast phantom stock is growing - flagged before the next sale so you don’t oversell.',
+};
+
+export const GLOSSARY_KEYS = Object.keys(GLOSSARY);

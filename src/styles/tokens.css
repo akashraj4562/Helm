@@ -1,0 +1,37 @@
+/* Helm design tokens (BUILD-PLAN S7). Components reference these, never raw hex.
+   This single file is the only thing preventing palette/spacing drift across 31 modules. */
+:root {
+  /* surfaces - hairlines over shadows */
+  --bg: #0a0e15;
+  --surface: #0f1623;
+  --surface-2: #141d2e;
+  --surface-3: #1a2436;
+  --line: #212c3f;
+  --line-strong: #2c3a52;
+
+  /* text */
+  --text: #e7eef8;
+  --text-dim: #9db0c6;
+  --text-mute: #647488;
+
+  /* brand */
+  --accent: #4f8cff;
+  --accent-bg: rgba(79, 140, 255, 0.12);
+
+  /* routing tiers (semantic) */
+  --auto: #2bd07a;        --auto-bg: rgba(43, 208, 122, 0.12);
+  --onetap: #45b6f5;      --onetap-bg: rgba(69, 182, 245, 0.12);
+  --review: #f5a623;      --review-bg: rgba(245, 166, 35, 0.12);
+  --escalate: #f1556c;    --escalate-bg: rgba(241, 85, 108, 0.12);
+
+  /* provenance */
+  --measured: #9db0c6;
+  --projected: #b08cf0;   --projected-bg: rgba(176, 140, 240, 0.12);
+  --derived: #647488;
+
+  /* money delta direction */
+  --pos: #2bd07a;
+  --neg: #f1556c;
+
+  --radius: 10px;
+}

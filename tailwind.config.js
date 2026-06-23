@@ -1,0 +1,41 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        bg: 'var(--bg)',
+        surface: 'var(--surface)',
+        'surface-2': 'var(--surface-2)',
+        'surface-3': 'var(--surface-3)',
+        line: 'var(--line)',
+        'line-strong': 'var(--line-strong)',
+        text: 'var(--text)',
+        dim: 'var(--text-dim)',
+        mute: 'var(--text-mute)',
+        accent: 'var(--accent)',
+        'accent-bg': 'var(--accent-bg)',
+        auto: 'var(--auto)',
+        'auto-bg': 'var(--auto-bg)',
+        onetap: 'var(--onetap)',
+        'onetap-bg': 'var(--onetap-bg)',
+        review: 'var(--review)',
+        'review-bg': 'var(--review-bg)',
+        escalate: 'var(--escalate)',
+        'escalate-bg': 'var(--escalate-bg)',
+        measured: 'var(--measured)',
+        projected: 'var(--projected)',
+        'projected-bg': 'var(--projected-bg)',
+        derived: 'var(--derived)',
+        pos: 'var(--pos)',
+        neg: 'var(--neg)',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
+      borderRadius: { DEFAULT: '10px' },
+    },
+  },
+  plugins: [],
+};
